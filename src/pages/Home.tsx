@@ -289,8 +289,8 @@ const Home = ({ isDark }: any) => {
                             {[
                                 { num: '4+', label: 'Years Exp.' },
                                 { num: '10+', label: 'Projects' },
-                                { num: '3', label: 'Tech Stacks' },
-                                { num: '1', label: 'Startup Founded' },
+                                { num: '4', label: 'Tech Stacks' },
+                                { num: '2', label: 'Startup Founded' },
                             ].map(s => (
                                 <div key={s.label} className="bg-[#090909] p-4 text-center">
                                     <span className="font-display font-extrabold text-[1.6rem] text-[#E8870A] tracking-tight block">{s.num}</span>
@@ -523,10 +523,10 @@ const Home = ({ isDark }: any) => {
                     </p>
 
                     <a
-                        href="mailto:brightchibuzorphilip@gmail.com"
+                        href="mailto:pbright103@gmail.com"
                         className="inline-flex items-center gap-2.5 font-mono-custom text-[1rem] text-[#F5F3EE] no-underline border-b border-white/20 pb-1 mb-12 transition-all hover:text-[#E8870A] hover:border-[#E8870A] reveal reveal-delay-2"
                     >
-                        brightchibuzorphilip@gmail.com
+                        pbright103@gmail.com
                     </a>
 
                     <div className="flex items-center justify-center gap-6 flex-wrap reveal reveal-delay-3">
