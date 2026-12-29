@@ -8,11 +8,17 @@
 
 
 
+
 * {
   padding: 0;
   margin: 0;
   box-sizing: border-box;
   font-family: "Sora", serif;
+}
+
+@font-face {
+  font-family: 'Neue Montreal';
+  src: url('/fonts/NeueMontreal-Regular.woff2') format('woff2');
 }
 
 
