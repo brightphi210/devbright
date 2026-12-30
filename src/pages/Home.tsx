@@ -50,7 +50,7 @@ const LINKS = [
     { label: 'GitHub', href: 'https://github.com/brightphi210' },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/chibuzor-philip12/' },
     { label: 'Portfolio', href: 'https://brightcode.vercel.app/' },
-    { label: 'Betamind', href: 'https://betaminds.online/' },
+    { label: 'Betamind', href: 'https://app.betaminds.online/mentors/8b39f52f-64fc-41f0-930e-049a723e318c' },
 ];
 
 const INTERESTS = ['React', 'TypeScript', 'Python', 'Artificial Intelligence', 'FinTech', 'E-commerce', 'Mentorship', 'Entrepreneurship'];
